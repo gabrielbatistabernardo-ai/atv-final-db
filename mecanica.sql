@@ -39,6 +39,21 @@ CREATE TABLE ordem(
   valor_total DECIMAL(10, 2)
 );
 
+CREATE TABLE ordem(
+  id_ordem SERIAL PRIMARY KEY,
+
+
+
+
+
+
+);
+
+
+
+
+
+
 
 
 
