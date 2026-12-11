@@ -32,7 +32,10 @@ CREATE TABLE veiculos(
 );
 
 INSERT INTO veiculos (nome, modelo, marca, ano_fabri) VALUES
-('opala', 'hat', 'chevrollet', '1980');
+('opala', 'hat', 'chevrollet', '1980'),
+('peida fogo', 'Rapide S 6.0 V12 550cv', 'ASTON MARTIN', '2014'),
+('malvadinha', 'Mystique GS 2.5 V6 Mec.', 'Mercury', '1995'),
+('zépelintrinha', 'Buggy VII/VII BIG', 'Bugre', '2008');
 
 SELECT * FROM veiculos;
 
