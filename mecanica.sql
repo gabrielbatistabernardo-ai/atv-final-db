@@ -45,7 +45,13 @@ INSERT INTO ordem (problema, diagnostico) VALUES
 SELECT * FROM ordem LIMIT 100;
 
 
+CREATE TABLE pecas(
+  id_pecas SERIAL PRIMARY KEY,
+  nome VARCHAR(100),
+  modelo VARCHAR(100),
+  tamanho DECIMAL(10, 2)
 
+);
 
 
 
