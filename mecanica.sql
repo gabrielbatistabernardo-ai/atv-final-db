@@ -10,8 +10,8 @@ CREATE TABLE cliente(
   telefone VARCHAR(20),
   cpf_cnpj VARCHAR(14)
 
-
 );
+
 INSERT INTO cliente (nome, email, idade, telefone, cpf_cnpj) VALUES 
 ('resenhudo', 'resenhudo@thechoice.com', '2067-07-06', '99967-6677', '9678430001-69'),
 ('José Elias de Paula', 'jose-depaula83@phocus.com.br', '2067-12-06', '99987-6677', '363.134.152-05'),
@@ -22,6 +22,7 @@ INSERT INTO cliente (nome, email, idade, telefone, cpf_cnpj) VALUES
 ('Aparecida Sebastiana Novaes', 'aparecida-novaes84@salvagninigroup.com', '2067-07-03', '40967-6677', '96710201-69');
 
 SELECT * FROM cliente;
+
 
 CREATE TABLE veiculos(
   id_veiculos SERIAL PRIMARY KEY,
@@ -40,16 +41,16 @@ INSERT INTO veiculos (nome, modelo, marca, ano_fabri) VALUES
 
 SELECT * FROM veiculos;
 
+
 CREATE TABLE ordem(
   id_ordem SERIAL PRIMARY KEY,
-  id_veiculo INT,
-  abertura DATE,
-  fechamento DATE,
-  problema VARCHAR(500),
+  id_veiculo INT NOT NULL,
+  abertura DATE NOT NULL,
+  fechamento DATE NOT NULL,
+  problema VARCHAR(500) NOT NULL,
   diagnostico VARCHAR(500),
-  valor_total DECIMAL(10, 2)
+  valor_total NUMERIC(10, 2)
 );
-
 
 INSERT INTO ordem (id_veiculo, abertura, fechamento, problema, diagnostico, valor_total) VALUES
 (1, '2067-08-10', '2067-08-12', 'VAZAMENTO DE OLEO NO CARTER', 'TROCA DE JUNTA E FILTRO DE OLEO', 320.50),
@@ -59,9 +60,11 @@ INSERT INTO ordem (id_veiculo, abertura, fechamento, problema, diagnostico, valo
 (1, '2067-10-12', '2067-10-13', 'FREIO ASSOBIANDO E BAIXO', 'TROCA DE PASTILHAS E SANGRIA', 215.40),
 (2, '2067-11-02', '2067-11-10', 'SUPERAQUECIMENTO NO TRANSITO', 'LIMPEZA DO SISTEMA E VALVULA TERMOSTATICA', 980.25),
 (3, '2067-11-18', '2067-11-19', 'CARRO ENGASGANDO AO ACELERAR', 'LIMPEZA DE BICOS E BOMBA DE COMBUSTIVEL', 410.00),
-(4, '2067-12-01', NULL, 'ELETRICA DO PAINEL APAGANDO', 'EM ANALISE PELO ELETRICISTA', 0.00);
+(4, '2067-12-01', '2067-12-09', 'ELETRICA DO PAINEL APAGANDO', 'EM ANALISE PELO ELETRICISTA', 10.00);
 
 SELECT * FROM ordem;
+
+
 
 
 CREATE TABLE pecas(
@@ -85,3 +88,4 @@ INSERT INTO pecas (nome, modelo, tamanho) VALUES
 ('PALHETA LIMPADOR PARABRISA', 'ONIX 2020', 60.0);
 
 SELECT * FROM pecas;
+
