@@ -50,7 +50,8 @@ CREATE TABLE ordem(
   fechamento DATE NOT NULL,
   problema VARCHAR(500) NOT NULL,
   diagnostico VARCHAR(500),
-  valor_total NUMERIC(10, 2)
+  valor_total NUMERIC(10, 2),
+  CONSTRAINT fk_ordem_veiculo FOREIGN KEY (id_veiculo) REFERENCES veiculos(id_veiculos)
 );
 
 INSERT INTO ordem (id_veiculo, abertura, fechamento, problema, diagnostico, valor_total) VALUES
