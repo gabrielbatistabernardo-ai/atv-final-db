@@ -27,4 +27,6 @@ CREATE TABLE veiculos(
 INSERT INTO veiculos (nome, modelo, marca, ano_fabri) VALUES
 ('opala', 'hat', 'chevrollet', '1980');
 
+SELECT * FROM veiculos;
+
 
