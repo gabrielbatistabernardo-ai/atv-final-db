@@ -39,17 +39,9 @@ CREATE TABLE ordem(
   valor_total DECIMAL(10, 2)
 );
 
-CREATE TABLE ordem(
-  id_ordem SERIAL PRIMARY KEY,
 
-
-
-
-
-
-);
-
-
+INSERT INTO ordem (problema, diagnostico) VALUES
+('CAMBIO DERRETIDO', 'TROCA DE CAMBIO');
 
 
 
