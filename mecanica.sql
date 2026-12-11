@@ -91,3 +91,14 @@ INSERT INTO pecas (nome, modelo, tamanho) VALUES
 
 SELECT * FROM pecas;
 
+
+SELECT 
+    c.id_cliente, 
+    c.nome AS cliente, 
+    v.marca, 
+    o.valor_total
+FROM ordem o
+INNER JOIN veiculos v ON v.id_veiculos = o.id_veiculo
+INNER JOIN cliente c ON c.id_cliente = v.fk_cliente
+ORDER BY o.valor_total ASC;
+
