@@ -13,3 +13,5 @@ CREATE TABLE cliente(
 );
 INSERT INTO cliente (nome, email, idade, telefone, cpf_cnpj) VALUES 
 ('resenhudo', 'resenhudo@thechoice.com', '06/07/2067', '99967-6677', '9678430001-69');
+SELECT * FROM cliente;
+
