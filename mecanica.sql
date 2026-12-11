@@ -23,13 +23,14 @@ INSERT INTO cliente (nome, email, idade, telefone, cpf_cnpj) VALUES
 
 SELECT * FROM cliente;
 
-
 CREATE TABLE veiculos(
   id_veiculos SERIAL PRIMARY KEY,
   nome VARCHAR(100) NOT NULL,
   modelo VARCHAR(100) NOT NULL,
   marca VARCHAR(50) NOT NULL,
-  ano_fabri INT NOT NULL
+  ano_fabri INT NOT NULL,
+  fk_cliente INT NOT NULL,
+  CONSTRAINT fk_veiculo_cliente FOREIGN KEY (fk_cliente) REFERENCES cliente(id_cliente)
 
 );
 
