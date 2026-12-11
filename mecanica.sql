@@ -29,4 +29,17 @@ INSERT INTO veiculos (nome, modelo, marca, ano_fabri) VALUES
 
 SELECT * FROM veiculos;
 
+CREATE TABLE ordem(
+  id_ordem SERIAL PRIMARY KEY,
+  id_veiculo INT,
+  abertura DATE,
+  fechamento DATE,
+  problema VARCHAR(500),
+  diagnostico VARCHAR(500),
+  valor_total DECIMAL(10, 2)
+);
+
+
+
+
 
