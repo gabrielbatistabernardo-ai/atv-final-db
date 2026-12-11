@@ -15,3 +15,12 @@ INSERT INTO cliente (nome, email, idade, telefone, cpf_cnpj) VALUES
 ('resenhudo', 'resenhudo@thechoice.com', '06/07/2067', '99967-6677', '9678430001-69');
 SELECT * FROM cliente;
 
+CREATE TABLE veiculos(
+  id_veiculos SERIAL PRIMARY KEY,
+  nome VARCHAR(100) NOT NULL,
+  modelo VARCHAR(100) NOT NULL,
+  marca VARCHAR(50) NOT NULL,
+  ano_fabri INT NOT NULL
+
+);
+
