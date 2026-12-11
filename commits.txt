@@ -1,0 +1,17 @@
+commit ea8c723dc60490192c9866a0f3a2271715cb0c7d
+Author: gabrielbatistabernardo-ai <gabriel.batista.bernardo@escola.pr.gov.br>
+Date:   Fri Dec 11 07:55:30 2026 -0300
+
+    Commit dos valores que vão nessa tabela cliente
+
+commit 8205f67dc4a696a7c1f9f322f1fc117ac495c313
+Author: gabrielbatistabernardo-ai <gabriel.batista.bernardo@escola.pr.gov.br>
+Date:   Fri Dec 11 07:54:25 2026 -0300
+
+    Commit da primeira tabela, cliente com seu ID
+
+commit edeabcb595ee0cbd7202ea9d308d71d7fc322f95
+Author: gabrielbatistabernardo-ai <gabriel.batista.bernardo@escola.pr.gov.br>
+Date:   Fri Dec 11 07:51:34 2026 -0300
+
+    commitando o DROP TABLE, pra que caso haja alguma tabela repetida ela seja apagada
