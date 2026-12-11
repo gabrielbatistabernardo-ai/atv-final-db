@@ -12,7 +12,14 @@ CREATE TABLE cliente(
 
 );
 INSERT INTO cliente (nome, email, idade, telefone, cpf_cnpj) VALUES 
-('resenhudo', 'resenhudo@thechoice.com', '06/07/2067', '99967-6677', '9678430001-69');
+('resenhudo', 'resenhudo@thechoice.com', '2067-07-06', '99967-6677', '9678430001-69'),
+('José Elias de Paula', 'jose-depaula83@phocus.com.br', '2067-12-06', '99987-6677', '363.134.152-05'),
+('Murilo Oliver Oliver Lopes', 'murilo_lopes@torah.com.br', '2067-07-06', '99967-6677', '9678430002-70'),
+('Elza Lara Aurora Duarte', 'elza.lara.duarte@sha.com.br', '2067-07-03', '49967-6677', '9333001-69'),
+('Gabrielly Louise Milena Fernandes', 'gabrielly-fernandes75@julianacaran.com.br', '2067-07-01', '89967-6677', '9614430001-69'),
+('Rosa Francisca Vieira', 'rosa-vieira80@sent.com', '2067-07-02', '12967-6677', '9678980001-69'),
+('Aparecida Sebastiana Novaes', 'aparecida-novaes84@salvagninigroup.com', '2067-07-03', '40967-6677', '96710201-69');
+
 SELECT * FROM cliente;
 
 CREATE TABLE veiculos(
