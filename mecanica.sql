@@ -42,7 +42,7 @@ CREATE TABLE ordem(
 
 INSERT INTO ordem (problema, diagnostico) VALUES
 ('CAMBIO DERRETIDO', 'TROCA DE CAMBIO');
-
+SELECT * FROM ordem LIMIT 100;
 
 
 
