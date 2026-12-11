@@ -56,4 +56,4 @@ CREATE TABLE pecas(
 INSERT INTO pecas (nome, modelo, tamanho) values
 ('FREIO DIANTEIRO CELTA', 'CELTA 2010', 10.9);
 
-
+SELECT * FROM pecas;
