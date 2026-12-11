@@ -1,3 +1,4 @@
+DROP TABLE pecas;
 DROP TABLE ordem;
 DROP TABLE veiculos;
 DROP TABLE cliente;
